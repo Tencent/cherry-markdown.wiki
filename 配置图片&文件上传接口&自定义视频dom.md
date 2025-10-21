@@ -200,6 +200,7 @@ new Cherry({
 
 ## 自定义视频dom
 <img width="1113" height="873" alt="image" src="https://github.com/user-attachments/assets/b18c1d10-f238-411b-acef-c698e656b3ca" />
+
 ```
 engine: {
     syntax: {
