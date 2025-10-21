@@ -197,3 +197,20 @@ new Cherry({
     },
 });
 ```
+
+## 自定义视频dom
+<img width="1113" height="873" alt="image" src="https://github.com/user-attachments/assets/b18c1d10-f238-411b-acef-c698e656b3ca" />
+```
+engine: {
+    syntax: {
+      image: {
+        videoWrapper: (link, type, defaultWrapper) => {
+          if (type !== 'video')
+            return defaultWrapper;
+          return 自己的视频解析(link);
+        },
+      },
+  }
+}
+```
+
