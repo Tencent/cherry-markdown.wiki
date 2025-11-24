@@ -15,7 +15,7 @@ function myFileUpload(file, callback) {
         if (err) {
             // 上传失败
         } else {
-            callback(url);
+            callback(url, {name: file.name});
         }
     });
 }
@@ -62,7 +62,7 @@ function myFileUpload(file, callback) {
                 });
             } else {
                 // 如果上传的是文件
-                callback(url);
+                callback(url, {name: file.name});
             }
         }
     });
@@ -154,7 +154,7 @@ function fileUploadMulti(files, callback) {
           },
         });
       } else {
-        resolve('images/demo-dog.png');
+        resolve('images/demo-dog.png', {name: file.name});
       }
     });
     promises.push(promise);
