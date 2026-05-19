@@ -18,4 +18,4 @@
 - [事件&回调](https://github.com/Tencent/cherry-markdown/wiki/%E4%BA%8B%E4%BB%B6&%E5%9B%9E%E8%B0%83)
 - [API](https://tencent.github.io/cherry-markdown/examples/api.html)
 - [竞品分析](https://github.com/Tencent/cherry-markdown/wiki/%E7%AB%9E%E5%93%81%E5%88%86%E6%9E%90)
-- [性能介绍](https://github.com/Tencent/cherry-markdown/wiki/%E6%80%A7%E8%83%BD%E7%AF%87)
+- [性能介绍](https://github.com/Tencent/cherry-markdown/wiki/%E7%BC%96%E8%BE%91%E5%99%A8%E6%80%A7%E8%83%BD)
