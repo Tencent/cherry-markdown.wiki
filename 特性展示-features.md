@@ -1,176 +1,466 @@
+> 📅 本文对应版本：**Cherry Markdown v0.11.12**（2026-10-30 更新）
+>
+> 👉 想直接看效果？所有特性都可在 [全部功能在线 Demo](https://tencent.github.io/cherry-markdown/examples/index.html) 中体验。
+
+# 中文版
+
+Cherry Markdown 的特性大致可以分为七类：
+
+- 📝 [语法特性](#语法特性) — 扩展语法
+- 🎨 [编辑体验](#编辑体验) — 编辑器交互与效率
+- 🖼️ [所见即所得](#所见即所得) — 预览区直接编辑
+- 📊 [图表与可视化](#图表与可视化) — Mermaid / Echarts / PlantUML
+- 🤖 [AI 流式场景](#ai-流式场景) — Stream 包与流式渲染
+- 🎭 [主题与定制](#主题与定制)
+- ⚡ [性能特性](#性能特性)
+
+---
+
 ## 语法特性
 
-> 支持了所有常用的、通用的语法，除此之外我们还支持了一些有意思的语法
+> 支持了所有常用的、通用的 Markdown 语法；此外还支持了一批扩展语法，详细语法规则见 [自定义语法](自定义语法)。
 
-### 特性 1：图片尺寸、阴影、边框、圆角
+### 📐 图片尺寸、阴影、边框、圆角、对齐
 
 #### 语法
 
 `![img #宽度#高度#对齐方式][图片URL或引用]`
 
-> 其中，`宽度`、`高度`支持：绝对像素值（比如200px）、相对外层容器百分比（比如50%），
-`对齐方式`候选值有：左对齐（缺省）、右对齐（right）、居中（center）、悬浮左、右对齐（float-left/right）
+> `宽度`、`高度`支持：绝对像素值（如 `200px`）、相对外层容器百分比（如 `50%`）；
+> `对齐方式`候选值：左对齐（缺省）、右对齐（`right`）、居中（`center`）、悬浮左右对齐（`float-left` / `float-right`）。
 
 ![图片编辑](https://github.com/Tencent/cherry-markdown/assets/998441/5d3fffda-b224-4251-9552-27a2b3a41fcd)
 
------
+---
 
-### 特性 2：信息面板、手风琴
+### 💡 信息面板、手风琴
+
 ![信息面板](https://github.com/Tencent/cherry-markdown/assets/998441/95e601db-50d2-476e-be33-359b396be62e)
 ![手风琴](https://github.com/Tencent/cherry-markdown/assets/998441/033fe94e-70f5-4e76-a9f9-a37993b3c2c9)
 
+---
 
------
+### 🎨 字体颜色、字体大小、对齐方式
 
-### 特性 3：字体颜色、字体大小、对齐方式
 ![字体样式](https://github.com/Tencent/cherry-markdown/assets/998441/c72e099d-6802-492a-a78e-d70d7d4ff113)
 
+---
 
-------
+### ⏱️ 时间线语法 `v0.11.7+`
 
-## 功能特性
+通过简单的语法快速生成竖向时间线，适合写变更日志、项目里程碑等场景。👉 [在线 Demo](https://tencent.github.io/cherry-markdown/examples/index.html)
 
-### 特性 1：复制Html粘贴成MD语法
-![1](https://github.com/Tencent/cherry-markdown/assets/998441/3cc8c7ea-4d34-4dc9-a744-7f77999d349f)
+---
 
+### 📑 选项卡 / Tabs 语法 `v0.11.7+`
 
-#### 使用场景
+一段 Markdown 里展示多个 Tab 页，适合"同一个操作在不同环境下的做法"类文档。👉 [在线 Demo](https://tencent.github.io/cherry-markdown/examples/index.html)
 
-- Markdown初学者快速熟悉MD语法的一个途径
-- 为调用方提供一个历史富文本数据迁成Markdown数据的方法
+---
 
-----
+### 📰 多列布局（两列、三列、无限列）`v0.11.4` / `v0.11.7+`
 
-### 特性 2：经典换行&常规换行
+- `v0.11.4` 新增两列、三列布局；
+- `v0.11.7` 起支持**无限列**和**对齐方式**配置。
+
+典型场景：横向对比表、杂志化排版。👉 [在线 Demo](https://tencent.github.io/cherry-markdown/examples/index.html)
+
+---
+
+### 📂 `<details>` 折叠语法 `v0.11.11+`
+
+直接使用原生 `<details>` 标签创建可折叠内容块（close #1902），长文档摘要/FAQ 页首选。👉 [在线 Demo](https://tencent.github.io/cherry-markdown/examples/index.html)
+
+---
+
+### 🔣 LaTeX 风格公式 `v0.11.11+`
+
+除原有的 `$...$` 与 `$$...$$` 外，新增支持：
+
+- 行内公式：`\(...\)`
+- 块级公式：`\[...\]`
+
+并通过 `engine.syntax.inlineMath.TeXDelimiter` / `engine.syntax.mathBlock.TeXDelimiter` 控制是否开启（默认开启，close #775）。公式可延时加载 MathJax（`v0.11.3+`）。
+
+---
+
+### 🔡 Ruby（拼音/注音）
+
+常见于教学场景，给汉字标注拼音。详见 [自定义语法](自定义语法)。
+
+---
+
+### 📊 根据表格内容生成图表
+
+表格后接代码块即可生成柱状图、折线图、饼图等。👉 [表格图表 Demo](https://tencent.github.io/cherry-markdown/examples/index.html)
+
+---
+
+### 🧩 其它扩展语法
+
+- 连续空格语法（`v0.10.1`）
+- 上下标、下划线、删除线
+- 目录自动生成（根据 h1~h6）
+- `autolink` 支持通过 `breakChars` 配置中断字符（`v0.11.9`）
+- Front Matter（已严格识别分隔符，不会误吞表格内容，`v0.11.11`）
+
+---
+
+## 编辑体验
+
+### 🔍 内置搜索/替换面板 `v0.11.4+`
+
+通过工具栏 `search` 按钮启用，支持：
+
+- **Ctrl+F** 查找
+- **Ctrl+H** 替换
+- 选中所有匹配项（一键进入多光标编辑模式）
+- 中英文多语言文案
+
+👉 [在线 Demo](https://tencent.github.io/cherry-markdown/examples/index.html)
+
+---
+
+### ✍️ 多光标编辑
+
+想要批量修改？多光标编辑可以快速搞定。配合 `v0.11.4` 新增的"选中所有匹配项"按钮，体验更顺畅。
+
+![多光标](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_cursor.gif)
+
+---
+
+### 💡 输入联想 `v0.10.1+`
+
+- 支持自定义候选项
+- 支持行内公式、块级公式联想
+- 典型场景：输入 `/` 弹出命令菜单、输入 `@` 弹出成员列表
+
+---
+
+### ⌨️ 快捷键体系
+
+- 支持配置快捷键（[配置快捷键](配置快捷键)）
+- **Sublime 风格快捷键**（`v0.11.0+`）：在上方插入空行、选中括号内容、选中所有相同文本、多光标操作等，Windows 与 Mac 均已绑定
+- 支持 **Vim 模式**（`v0.11.0+` 已改为懒加载，不开启时不增加体积）
+
+---
+
+### 📝 经典换行 / 常规换行
+
+团队对 Markdown 源码有最大宽度限制？一键切回经典换行（两个及以上连续换行才算一个换行）。
+
 ![br](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_br.gif)
 
+---
+
+### 📋 复制粘贴能力
+
+- **复制**（`v0.10.1` 重构）：同时输出 `text/html`（带样式富文本）和 `text/plain`（原始 Markdown）。粘贴到微信公众号、Word、飞书文档等场景保留格式；粘贴到纯文本编辑器时拿到源码。
+- **粘贴 HTML**：首次粘贴 HTML 内容时默认转换为 Markdown 语法（`v0.11.0` 修复了提示文案），可一键切回纯文本模式
+- **异步粘贴回调**：`onPaste` 支持异步回调（`v0.11.0+`）
+- **从 VS Code 复制粘贴**：光标位置已修复（`v0.11.4`）
+
+![1](https://github.com/Tencent/cherry-markdown/assets/998441/3cc8c7ea-4d34-4dc9-a744-7f77999d349f)
+
 #### 使用场景
 
-团队对markdown源码有最大宽度限制？一键切回经典换行（两个及以上连续换行才算一个换行）
+- Markdown 初学者快速熟悉 MD 语法
+- 为调用方提供历史富文本数据迁移到 Markdown 的能力
 
------
+---
 
-### 特性 3: 多光标编辑
-![br](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_cursor.gif)
+### 📎 拖拽插入文件 `v0.11.5+`
 
-#### 使用场景
+支持直接把文件拖进编辑器完成插入；可同时拖拽多个文件。
 
-想要批量修改？可以试试多光标编辑（快捷键、搜索多光标选中等功能正在开发中）
+---
 
-### 特性 4：draw.io画图
-![drawio编辑](https://github.com/Tencent/cherry-markdown/assets/998441/e28377a0-e772-47f4-9f39-0bf806a6786e)
+### 🚫 禁用编辑器 `v0.11.7+`
 
+新增 `setDisable()` 方法，便于只读态/加载态等场景。
 
-### Feature 5：表格编辑
+---
+
+### 🗑️ 清空撤销历史 `v0.11.11+`
+
+新增 `clearUndoRedo()` 接口，客户端切换文件时可清空撤销栈。
+
+---
+
+## 所见即所得
+
+### 🖼️ 图片所见即所得
+
+预览区直接拖拽调整图片尺寸、设置对齐方式。
+👉 [图片 Demo](https://tencent.github.io/cherry-markdown/examples/img.html)
+
+---
+
+### 📊 表格所见即所得（`v0.10.1` 重构）
+
+- 新增菜单气泡
+- 支持边界插入行/列
+- 列宽拖拽
+- 多主题样式
+- 支持 HTML 原生 `<table>` 标签
+- 支持引用式表格编辑
+
+👉 [表格 Demo](https://tencent.github.io/cherry-markdown/examples/table.html)
+
 ![表格编辑](https://github.com/Tencent/cherry-markdown/assets/998441/105b4713-9161-4521-b8f8-4dd303449e58)
 
+---
 
-### 特性 6：导出
-![wysiwyg](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_export.png)
+### 🖌️ draw.io 画图
 
--------
+预览区直接编辑 draw.io 图表。👉 [全部功能 Demo](https://tencent.github.io/cherry-markdown/examples/index.html) 里有可运行示例。
+
+![drawio编辑](https://github.com/Tencent/cherry-markdown/assets/998441/e28377a0-e772-47f4-9f39-0bf806a6786e)
+
+---
+
+## 图表与可视化
+
+### 📈 Mermaid
+
+- **可选依赖**：Cherry v0.11.0+ 使用 `mermaid@^11.14.0` 作为 `optionalDependencies`；**完整版** `cherry-markdown(.esm).js` 把 mermaid 打进 bundle 开箱即用；**引擎版** `engine(.esm).js` 不打进 bundle 但运行时必须外部提供 mermaid；**core / engine.core / stream** 既不打进 bundle 也不强依赖，可按需加载（详见 [构建产物介绍](构建产物介绍)）
+- **动态安装**（`v0.11.4+`）：通过配置 `src` 字段，Cherry 可自动按需加载 mermaid
+- **源码/预览切换工具栏**（`v0.11.0+`）：鼠标悬停时出现工具栏，可在图表和源码间快速切换，支持多主题
+- **图表尺寸拖拽调整与对齐**（`v0.11.0+`）：支持左对齐、居中、右对齐、左浮动、右浮动
+- **延时加载 MathJax**（`v0.11.3+`）
+
+👉 [Mermaid Demo](https://tencent.github.io/cherry-markdown/examples/mermaid.html)
+
+---
+
+### 📉 Echarts 代码块 `v0.11.0+`
+
+直接写 Echarts 代码块即可渲染图表（新增 `echarts` 代码块插件）；注入实例时也会从调用方注入的实例读取和注册地图（`v0.11.12` 修复）。
+`v0.10.1` 还新增了散点图、桑基图、地图等图表类型。
+
+---
+
+### 📐 PlantUML `v0.11.11+`
+
+支持新旧两种 PlantUML 编码方式，可通过配置项切换。
+
+---
+
+### 📤 导出
+
+支持导出 PDF、图片（PNG，`v0.11.0` 由 JPEG 改为 PNG）、Markdown、HTML。导出 HTML 后在 Safari/IE 中打开乱码问题已修复（`v0.11.4`）。
+
+![导出](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_export.png)
+
+---
+
+## AI 流式场景
+
+> Cherry 提供了专门为 AI chat / 流式文本输出场景设计的 **Stream 包**，详见 [构建产物介绍](构建产物介绍)。
+
+### 🤖 Stream 构建产物 `v0.11.0+`
+
+- 只包含 **Engine + Previewer**，不含 Editor / Toolbar
+- 不内置 mermaid 等大型依赖，体积最小
+- 适用于 AI 对话气泡、纯文档预览
+
+👉 [AI chat Demo](https://tencent.github.io/cherry-markdown/examples/ai_chat.html)
+
+---
+
+### 🔄 流式输出自动闭合语法 `v0.10.3+` / `v0.11.0+`
+
+AI 边输出边渲染时，加粗、斜体、代码块、公式、链接、图片、标题、表格等未闭合语法会**自动补齐**，避免样式反复跳变。
+
+---
+
+### 🎯 虚拟光标 `v0.11.5+` / `v0.11.11+`
+
+- 流式输出时追加"输入光标"效果
+- 提供 `clearFlowSessionCursor()` 清理虚拟光标
+- 打字机模式与双向同步滚动已稳定（`v0.11.11`）
+
+---
+
+### ⚠️ 关闭下划线语法
+
+Stream 包默认关闭下划线语法（`v0.11.7+`），避免与 AI 输出中的 `_text_` 冲突。
+
+---
+
+## 主题与定制
+
+Cherry 内置多种主题，可通过工具栏切换或配置默认主题。详见 [配置主题](配置主题)。
+
+- **沉稳**主题（`v0.10.1` 新增）
+- **淡雅**主题（`v0.11.1` 重写）
+- **清幽**主题（`v0.11.1` 样式优化）
+- **默认**主题
+- **暗黑**主题（`v0.11.0` 修复 TOC 收起失效）
+- **深海**主题
+
+同时支持代码块独立主题切换。
+
+---
 
 ## 性能特性
 
-### 局部渲染
+### ⚡ 局部渲染
 
-> CherryMarkdown会判断用户到底变更了哪个段落，做到只渲染变更的段落，从而提升修改时的渲染性能
+Cherry Markdown 会判断用户变更了哪个段落，只渲染变更的段落，大幅提升修改时的渲染性能。
 
-![wysiwyg](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_myers.png)
+![局部渲染](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_myers.png)
 
-### 局部更新
+---
 
-> CherryMarkdown利用virtual dom机制实现对预览区域需要变更的内容进行局部更新的功能，从而减少了浏览器Dom操作，提高了修改时预览内容更新的性能
+### ⚡ 局部更新（Virtual DOM）
 
-![wysiwyg](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_vdom.gif)
+Cherry Markdown 利用 Virtual DOM 机制对预览区域需要变更的内容进行局部更新，减少浏览器 DOM 操作，提升预览更新性能。
 
+![局部更新](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_vdom.gif)
 
-------
+---
 
-## Syntax Feature
+### ⚡ 超大文档性能优化 `v0.11.0+`
 
-> It supports all common syntax. In addition, we also support some interesting syntaxes
+针对超大文档（#1600）优化了渲染性能。
 
-### Feature 1：Image zoom, alignment, reference
+---
 
-`![img #Width # height # alignment] [picture URL or reference]`
+### ⚡ 底层升级
 
-Among them, width and height support: absolute pixel value (such as 200px), relative outer container percentage (such as 50%), alignment candidate values ​​are: left-aligned (default), right-aligned (right), centered (center), Floating left and right alignment (float-left/right
+- **CodeMirror v6**（`v0.11.0`）：从 v5 升级到 v6，重构 CM6Adapter 适配器，优化特殊字符标记性能
+- **构建产物优化**（`v0.11.10` → `v0.11.11`）：迁移至 Vite+ 构建链、切换 Oxc 压缩器、ESM 产物 gzip 后体积减少约 18 KB
 
-#### Show case
+---
 
-![图片尺寸](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_image_size.png)
+# English Version
 
-### Feature 2：Generate chart based on table content
+> 📅 Updated for **Cherry Markdown v0.11.12** (2026-10-30)
+>
+> 👉 Try everything on the [full-feature online Demo](https://tencent.github.io/cherry-markdown/examples/index.html).
 
-![表格图表](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_table_chart.png)
+## Syntax Features
 
------
+Cherry supports all common Markdown syntax plus a rich set of extended syntaxes. See [自定义语法](自定义语法) for the full reference.
 
-### Feature 3：Font color, Font size
+### Image zoom, alignment, reference
 
-![字体样式](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_font.png)
+`![img #Width # Height # Alignment][image URL or reference]`
 
-------
+Width/height support absolute pixel values (e.g. `200px`) or percentages of the outer container (e.g. `50%`). Alignment supports left (default), `right`, `center`, `float-left`, `float-right`.
 
-## Functional Features
+![image size](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_image_size.png)
 
-### Feature 1：Copy HTML paste into MD syntax
+### Font color & font size
 
-![html转md](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_copy.gif)
+![font](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_font.png)
 
-#### Scenario
+### Generate chart based on table content
 
-- Provide Markdown beginners a way to quickly become familiar with MD syntax
-- Provide the caller a method to migrate historical rich text data into markdown data
+![table chart](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_table_chart.png)
 
-----
+### New syntaxes added in the past year
 
-### Feature 2：Classic break& regular break
+- **Timeline syntax** (`v0.11.7+`)
+- **Tabs syntax** (`v0.11.7+`)
+- **Multi-column layout** — 2/3 columns, then unlimited columns with alignment (`v0.11.4` / `v0.11.7+`)
+- **`<details>` collapsible block** (`v0.11.11+`)
+- **LaTeX-style formulas** `\(...\)` inline and `\[...\]` block (`v0.11.11+`)
+- **Continuous whitespace syntax** (`v0.10.1`)
+- **autolink `breakChars`** config (`v0.11.9`)
+
+👉 All of them are showcased in the [online Demo](https://tencent.github.io/cherry-markdown/examples/index.html).
+
+## Editing Experience
+
+### Built-in search/replace panel `v0.11.4+`
+
+Triggered via the toolbar `search` button. Supports **Ctrl+F** find, **Ctrl+H** replace, "select all matches" (multi-cursor), and i18n.
+
+### Multi-cursor editing
+
+![multi-cursor](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_cursor.gif)
+
+### Classic break & regular break
 
 ![br](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_br.gif)
 
-#### Scenario
+### Copy HTML paste into MD syntax
 
-Does the team have a maximum width limit on the markdown source code? One-click switch back to classic line break (only two or more consecutive line break can be regarded as one line feed)
+![copy](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_copy.gif)
 
------
+Since `v0.10.1`, Cherry writes **both** `text/html` (styled rich text) and `text/plain` (raw Markdown) to the clipboard, so pasting into WeChat/Word keeps styles, while pasting into plain text editors keeps the Markdown source.
 
-### Feature 3: Multi-cursor editing
+### Other editing goodies
 
-![br](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_cursor.gif)
+- Sublime-style shortcuts (`v0.11.0+`): insert blank line above, select bracket content, select all matching text, etc.
+- Vim mode (lazy-loaded, `v0.11.0+`)
+- Drag & drop files into the editor (`v0.11.5+`)
+- `setDisable()` API (`v0.11.7+`)
+- `clearUndoRedo()` API (`v0.11.11+`)
+- Input suggestions (`v0.10.1+`), including inline/block formula suggestions
 
-#### Scenario
+## WYSIWYG
 
-Want to batch modify? You can try multi-cursor editing (shortcut keys, search for multi cursor selection and other functions are under development)
+### Image WYSIWYG
 
-### Feature 4：Image size
+Resize and align images directly in the preview area. 👉 [Demo](https://tencent.github.io/cherry-markdown/examples/img.html)
 
-![wysiwyg](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_image_wysiwyg.gif)
+![image wysiwyg](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_image_wysiwyg.gif)
 
-### Feature 5：Table edit
+### Table WYSIWYG (refactored in `v0.10.1`)
 
-![wysiwyg](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_table_wysiwyg.gif)
+Bubble menu, boundary insert, column resize, multiple theme styles, HTML `<table>` support, reference-style table editing.
 
+![table wysiwyg](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_table_wysiwyg.gif)
 
-### Feature 6：export
+### draw.io
 
-![wysiwyg](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_export.png)
+Edit draw.io diagrams directly in the preview area. 👉 [full-feature Demo](https://tencent.github.io/cherry-markdown/examples/index.html)
 
--------
+## Charts & Visualization
 
-## Performance Features
+- **Mermaid** — declared as `optionalDependencies` (`^11.14.0`); the **full build** `cherry-markdown(.esm).js` bundles mermaid; the **engine build** `engine(.esm).js` doesn't bundle it but **requires mermaid at runtime** (top-level `import 'mermaid'` is preserved); **core / engine.core / stream** neither bundle nor require it. Dynamic install via `src` config (`v0.11.4+`); source/preview toolbar and size/alignment editing (`v0.11.0+`)
+- **Echarts code block** (`v0.11.0+`) — plus scatter, Sankey, map chart types (`v0.10.1`)
+- **PlantUML** — supports both legacy and new encoding methods (`v0.11.11+`)
+
+## AI Streaming Scenarios
+
+See [构建产物介绍](构建产物介绍) for the dedicated **Stream build**.
+
+- Stream build (`v0.11.0+`): Engine + Previewer only, no Editor/Toolbar, no mermaid bundled
+- Auto-closing of unclosed syntaxes while streaming (`v0.10.3+` / `v0.11.0+`)
+- Virtual cursor + `clearFlowSessionCursor()` (`v0.11.5+` / `v0.11.11+`)
+- Underscore syntax disabled by default in the stream build (`v0.11.7+`)
+
+👉 [AI chat Demo](https://tencent.github.io/cherry-markdown/examples/ai_chat.html)
+
+## Export
+
+Supports exporting to PDF, image (PNG since `v0.11.0`), Markdown, and HTML.
+
+![export](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_export.png)
+
+## Themes
+
+Built-in themes: default, dark, deep-sea, **steady** (`v0.10.1`), **elegant** (rewritten in `v0.11.1`), **tranquil** (`v0.11.1`). Code block themes can be switched independently. See [配置主题](配置主题).
+
+## Performance
 
 ### Local render
 
->Cherrymarkdown will judge which paragraph the user has changed and only render the changed paragraph, so as to improve the rendering performance during modification
+Cherry judges which paragraph the user changed and only renders the changed paragraph.
 
-![wysiwyg](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_myers.png)
+![myers](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_myers.png)
 
 ### Local update
 
->Cherrymarkdown uses the virtual DOM mechanism to locally update the content that needs to be changed in the preview area, which reduces the browser DOM operation and improves the performance of preview content update during modification
+Virtual-DOM based preview updates minimize browser DOM operations.
 
-![wysiwyg](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_vdom.gif)
+![vdom](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_vdom.gif)
 
--------
+### Platform upgrades
+
+- **CodeMirror v6** (`v0.11.0`)
+- Build-chain migrated to Vite+ with Oxc minifier (`v0.11.10` → `v0.11.11`); ESM gzipped size reduced by ~18 KB
