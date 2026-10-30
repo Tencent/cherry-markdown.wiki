@@ -65,15 +65,6 @@ cherry的主要特点是“**给的多**”，力求使用方能**开箱即用**
 - Previewer.js 右侧预览区的主体
 
 ## 未来规划
-### cherry自身能力增强
-- 语法再丰富
-- 支持WYSIWYG模式（打算[引入milkdown编辑器](https://github.com/Tencent/cherry-markdown/issues/1053)来实现），实现后cherry将支持四种模式：
-    - edit&preview 双栏编辑模式（左侧编辑，右侧预览，右侧预览区还可以进行部分所见即所得编辑）
-    - editOnly 纯编辑模式
-    - previewOnly 纯预览模式
-    - WYSIWYG 所见即所得编辑模式（其实就是milkdown编辑器）
-- 性能再优化（有用户反馈10w行且有非常多公式时卡死）
-- mermaid升级（新版mermaid不再支持同步调用了，所以cherry.engine.makeHtml要支持异步，改动比较大）
 
 ### 客户端慢慢做
 就按[规划](https://github.com/Tencent/cherry-markdown/issues/970)慢慢做
