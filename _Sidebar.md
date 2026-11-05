@@ -2,6 +2,7 @@
 - [Home](Home)
 - [hello world](hello-world)
 - [初识 Cherry Markdown](初识-cherry-markdown-编辑器)
+- [特性展示](特性展示-features)
 
 ### 📖 使用指南
 - [配置项全解](https://tencent.github.io/cherry-markdown/examples/config_helper/index.html) ↗
@@ -23,7 +24,6 @@
 ### 📦 构建与性能
 - [构建产物介绍](构建产物介绍)
 - [编辑器性能](编辑器性能)
-- [特性展示](特性展示-features)
 
 ### 🤝 参与贡献
 - [样式规范](样式规范)
