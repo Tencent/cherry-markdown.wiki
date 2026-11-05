@@ -6,8 +6,6 @@
 
 Cherry Markdown 是一款由 Tencent 开源的**纯前端 Markdown 编辑器组件**，由解析引擎、工具栏、编辑区、预览区四部分组成，开箱即用、可深度定制。详细介绍见 [初识 cherry-markdown 编辑器](初识-cherry-markdown-编辑器)。
 
-> English documentation is work-in-progress. For now, please refer to the inline comments and [API examples](https://tencent.github.io/cherry-markdown/examples/api.html).
-
 ---
 
 ## 在线体验
