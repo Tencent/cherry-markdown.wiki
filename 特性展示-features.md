@@ -157,6 +157,9 @@ Cherry Markdown 的特性大致可以分为七类：
 - **Sublime 风格快捷键**（`v0.11.0+`）：在上方插入空行、选中括号内容、选中所有相同文本、多光标操作等，Windows 与 Mac 均已绑定
 - 支持 **Vim 模式**（`v0.11.0+` 已改为懒加载，不开启时不增加体积）
 
+<img width="300px" src="https://github.com/user-attachments/assets/76185f14-11e8-4734-95e0-23005adabb43" />
+<img width="300px" src="https://github.com/user-attachments/assets/cba586f9-9934-4514-bf70-5d56fdf60c01" />
+
 ---
 
 ### 📝 经典换行 / 常规换行
@@ -192,6 +195,8 @@ Cherry Markdown 的特性大致可以分为七类：
 ### 🚫 禁用编辑器 `v0.11.7+`
 
 新增 `setDisable()` 方法，便于只读态/加载态等场景。
+<img width="80%" src="https://github.com/user-attachments/assets/4d08f7d4-a010-4df9-8299-daff0c9fc5dd" />
+
 
 ---
 
@@ -219,9 +224,7 @@ Cherry Markdown 的特性大致可以分为七类：
 - 支持 HTML 原生 `<table>` 标签
 - 支持引用式表格编辑
 
-👉 [表格 Demo](https://tencent.github.io/cherry-markdown/examples/table.html)
-
-![表格编辑](https://github.com/Tencent/cherry-markdown/assets/998441/105b4713-9161-4521-b8f8-4dd303449e58)
+<img width="80%" src="https://github.com/user-attachments/assets/ee368346-afdd-4fa4-a962-e526cb01cf4d" />
 
 ---
 
