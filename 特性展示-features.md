@@ -29,32 +29,39 @@ Cherry Markdown 的特性大致可以分为七类：
 > `宽度`、`高度`支持：绝对像素值（如 `200px`）、相对外层容器百分比（如 `50%`）；
 > `对齐方式`候选值：左对齐（缺省）、右对齐（`right`）、居中（`center`）、悬浮左右对齐（`float-left` / `float-right`）。
 
-![图片编辑](https://github.com/Tencent/cherry-markdown/assets/998441/5d3fffda-b224-4251-9552-27a2b3a41fcd)
+<img width="80%" src="https://github.com/user-attachments/assets/5adc93d8-fb81-4da5-88ba-0e5f72d676b3" />
+
 
 ---
 
 ### 💡 信息面板、手风琴
 
-![信息面板](https://github.com/Tencent/cherry-markdown/assets/998441/95e601db-50d2-476e-be33-359b396be62e)
-![手风琴](https://github.com/Tencent/cherry-markdown/assets/998441/033fe94e-70f5-4e76-a9f9-a37993b3c2c9)
+<img width="80%" src="https://github.com/user-attachments/assets/8184d6db-33ba-4903-97a8-9d9b7b564264" />
+<img width="80%" src="https://github.com/user-attachments/assets/57d30826-afb4-4c6e-9457-bd98d43bd13b" />
+<img width="80%" src="https://github.com/user-attachments/assets/f886b862-43ea-4966-b583-26000de889de" />
 
 ---
 
 ### 🎨 字体颜色、字体大小、对齐方式
 
-![字体样式](https://github.com/Tencent/cherry-markdown/assets/998441/c72e099d-6802-492a-a78e-d70d7d4ff113)
+<img width="80%" src="https://github.com/user-attachments/assets/30199013-e925-42d1-8158-78c2a63326e8" />
+
 
 ---
 
 ### ⏱️ 时间线语法 `v0.11.7+`
 
-通过简单的语法快速生成竖向时间线，适合写变更日志、项目里程碑等场景。👉 [在线 Demo](https://tencent.github.io/cherry-markdown/examples/index.html)
+通过简单的语法快速生成竖向时间线，适合写变更日志、项目里程碑等场景。
+<img width="80%" src="https://github.com/user-attachments/assets/4a6e6f50-6d47-44be-99be-76690ee4b51d" />
+
 
 ---
 
 ### 📑 选项卡 / Tabs 语法 `v0.11.7+`
 
-一段 Markdown 里展示多个 Tab 页，适合"同一个操作在不同环境下的做法"类文档。👉 [在线 Demo](https://tencent.github.io/cherry-markdown/examples/index.html)
+一段 Markdown 里展示多个 Tab 页，适合"同一个操作在不同环境下的做法"类文档。
+<img width="80%" src="https://github.com/user-attachments/assets/d0fa351f-e10d-4c96-ac1b-cad30fd60a5b" />
+
 
 ---
 
@@ -63,7 +70,9 @@ Cherry Markdown 的特性大致可以分为七类：
 - `v0.11.4` 新增两列、三列布局；
 - `v0.11.7` 起支持**无限列**和**对齐方式**配置。
 
-典型场景：横向对比表、杂志化排版。👉 [在线 Demo](https://tencent.github.io/cherry-markdown/examples/index.html)
+典型场景：横向对比表、杂志化排版。
+<img width="80%" src="https://github.com/user-attachments/assets/ae42682a-981e-4fea-ad69-4d5c68caa8d0" />
+
 
 ---
 
@@ -86,13 +95,17 @@ Cherry Markdown 的特性大致可以分为七类：
 
 ### 🔡 Ruby（拼音/注音）
 
-常见于教学场景，给汉字标注拼音。详见 [自定义语法](自定义语法)。
+常见于教学场景，给汉字标注拼音。详见。
+<img width="80%" src="https://github.com/user-attachments/assets/98bd2313-19d0-4721-a10d-b2dcbd5658f4" />
+
 
 ---
 
 ### 📊 根据表格内容生成图表
 
-表格后接代码块即可生成柱状图、折线图、饼图等。👉 [表格图表 Demo](https://tencent.github.io/cherry-markdown/examples/index.html)
+表格后接代码块即可生成柱状图、折线图、饼图等。
+<img width="80%" src="https://github.com/user-attachments/assets/5b0d03b5-e97a-4f8a-b7c8-5b03ea84ee6f" />
+
 
 ---
 
@@ -117,15 +130,16 @@ Cherry Markdown 的特性大致可以分为七类：
 - 选中所有匹配项（一键进入多光标编辑模式）
 - 中英文多语言文案
 
-👉 [在线 Demo](https://tencent.github.io/cherry-markdown/examples/index.html)
+<img width="80%" src="https://github.com/user-attachments/assets/7f8f33b6-07a8-4cf8-8012-e0756208696f" />
+
 
 ---
 
 ### ✍️ 多光标编辑
 
 想要批量修改？多光标编辑可以快速搞定。配合 `v0.11.4` 新增的"选中所有匹配项"按钮，体验更顺畅。
+<img width="80%" src="https://github.com/user-attachments/assets/563890af-9f03-47a1-9057-5a2c0f182f26" />
 
-![多光标](https://raw.githubusercontent.com/Tencent/cherry-markdown/main/examples/images/feature_cursor.gif)
 
 ---
 
