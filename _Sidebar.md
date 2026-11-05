@@ -6,15 +6,15 @@
 ### 📖 使用指南
 - [配置项全解](https://tencent.github.io/cherry-markdown/examples/config_helper/index.html) ↗
 - [API](https://tencent.github.io/cherry-markdown/examples/api.html) ↗
-- [调整工具栏](调整工具栏)
 - [配置主题](配置主题)
 - [多语言](多语言)
+- [配置快捷键](配置快捷键)
 - [事件 & 回调](事件&回调)
 
 ### 🧩 场景实践
 - [配置图片文件上传和自定义视频渲染](配置图片文件上传和自定义视频渲染)
 - [自定义语法](自定义语法)
-- [配置快捷键](配置快捷键)
+- [调整工具栏](调整工具栏)
 - [处理 URL](处理URL)
 - [图片懒加载](图片懒加载)
 - [扩展代码块语法](扩展代码块语法)
