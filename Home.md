@@ -10,25 +10,38 @@ Cherry Markdown 是一款由 Tencent 开源的**纯前端 Markdown 编辑器组�
 
 ## 在线体验
 
-### 入门示例
+### 📝 编辑器版本
 
-- [最简实现](https://tencent.github.io/cherry-markdown/examples/basic.html) — 几乎完全使用默认配置，引入 css + js + 一个 div + 三行代码即可运行
-- [H5](https://tencent.github.io/cherry-markdown/examples/h5.html) — 纯编辑模式和纯预览模式
-- [全部功能](https://tencent.github.io/cherry-markdown/examples/index.html) — 双栏编辑、自定义工具栏、自定义语法、所见即所得编辑、主题切换等能力的综合演示
+- 🏠 [Cherry Markdown 完整版](https://tencent.github.io/cherry-markdown/examples/index.html) — 双栏编辑，体验工具栏、扩展语法和主题切换。
+- ✍️ [Milkdown 编辑器](https://tencent.github.io/cherry-markdown/examples/milkdown/index.html) — 所见即所得编辑，在文档里直接修改正文、表格、公式和图表。
 
-### 功能示例
+### 🚀 快速上手
 
-- [多实例](https://tencent.github.io/cherry-markdown/examples/multiple.html)
-- [无 toolbar](https://tencent.github.io/cherry-markdown/examples/notoolbar.html)
+- [最简实现](https://tencent.github.io/cherry-markdown/examples/basic.html) — 查看最少的配置和接入代码。
+- [移动端](https://tencent.github.io/cherry-markdown/examples/h5.html) — 体验移动端纯编辑和纯预览模式。
 - [纯预览模式](https://tencent.github.io/cherry-markdown/examples/preview_only.html)
-- [标题自动序号](https://tencent.github.io/cherry-markdown/examples/head_num.html)
-- [图片所见即所得编辑尺寸](https://tencent.github.io/cherry-markdown/examples/img.html)
-- [表格所见即所得编辑尺寸](https://tencent.github.io/cherry-markdown/examples/table.html)
+- [无工具栏](https://tencent.github.io/cherry-markdown/examples/notoolbar.html)
+- [多实例](https://tencent.github.io/cherry-markdown/examples/multiple.html)
 
-### 进阶示例
+### 🎨 编辑与展示
 
-- [注入](https://tencent.github.io/cherry-markdown/examples/xss.html) — 演示如何通过配置支持 js/iframe 注入（典型场景：查看页需要运行脚本）
-- [流式输入模式（AI chat 场景）](https://tencent.github.io/cherry-markdown/examples/ai_chat.html) — 打开流式输入后，加粗斜体、代码块、无序列表、表格等内容的输入更加稳定（样式不会突然跳变或反复横跳）
+- [表格编辑](https://tencent.github.io/cherry-markdown/examples/table.html)
+- [图片编辑](https://tencent.github.io/cherry-markdown/examples/img.html)
+- [自动编号标题](https://tencent.github.io/cherry-markdown/examples/head_num.html)
+- [输入建议](https://tencent.github.io/cherry-markdown/examples/suggester.html)
+- [VIM 编辑模式](https://tencent.github.io/cherry-markdown/examples/vim.html)
+- [Mermaid 流程图](https://tencent.github.io/cherry-markdown/examples/mermaid.html)
+- [图表工具栏](https://tencent.github.io/cherry-markdown/examples/chart_toolbar_demo.html)
+- [Draw.io 集成](https://tencent.github.io/cherry-markdown/examples/drawio_demo.html)
+
+### 🧩 集成与扩展
+
+- [API 演示](https://tencent.github.io/cherry-markdown/examples/api.html)
+- 🛠️ [可视化配置生成器](https://tencent.github.io/cherry-markdown/examples/config_helper/index.html)
+- [AI Chat 流式输入](https://tencent.github.io/cherry-markdown/examples/ai_chat.html)（标准版）
+- ⚡ [AI Chat 流式输入（插件懒加载版）](https://tencent.github.io/cherry-markdown/examples/ai_chat_stream.html)
+- [自定义代码块容器](https://tencent.github.io/cherry-markdown/examples/custom_codeblock_wrapper.html)
+- [XSS 与脚本注入](https://tencent.github.io/cherry-markdown/examples/xss.html)（默认禁用，需配置后允许）
 
 ---
 
