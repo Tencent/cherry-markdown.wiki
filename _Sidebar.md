@@ -11,6 +11,7 @@
 - [多语言](多语言)
 - [配置快捷键](配置快捷键)
 - [事件 & 回调](事件&回调)
+- [配置mermaid和echarts](https://github.com/Tencent/cherry-markdown/wiki/%E6%9E%84%E5%BB%BA%E4%BA%A7%E7%89%A9%E4%BB%8B%E7%BB%8D#%E5%BC%95%E5%85%A5-mermaid)
 
 ### 🧩 场景实践
 - [配置图片文件上传和自定义视频渲染](配置图片文件上传和自定义视频渲染)
