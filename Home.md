@@ -80,6 +80,7 @@ yarn dev
 - [特性展示 features](特性展示-features) — Cherry 支持的所有能力一览
 - [初识 cherry-markdown 编辑器](初识-cherry-markdown-编辑器) — 组成、特点、目录结构与规划
 - [竞品分析](竞品分析) — 与同类编辑器的对比
+  - [2026-基于0.11.15版](竞品分析-2026-基于0.11.15版)
   - [由 Cross111 贡献](竞品分析-由-Cross111-贡献)
   - [由 Mohuuu 贡献](竞品分析-由-Mohuuu-贡献)
   - [由 Zerwolrod 贡献](竞品分析-由-Zerwolrod-贡献)
